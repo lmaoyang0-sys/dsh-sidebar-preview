@@ -1,0 +1,9 @@
+# dsh-sidebar-preview bundle patch: inserts its plugin row into the web
+# profile roster. The single row mounts BOTH halves: the host side (the
+# /sidebar-preview/read route serving file contents through the DSH fs
+# service) and the browser side (the "侧边栏" panel, produced-file chips,
+# header toggle, edge handle, and the plugin settings card, via the
+# dsh.client declaration in package.json).
+- insert:
+    - id: sidebar-preview
+      name: '@linxin666/dsh-sidebar-preview'
