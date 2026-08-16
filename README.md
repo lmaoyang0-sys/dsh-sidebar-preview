@@ -1,5 +1,7 @@
 # dsh-sidebar-preview
 
+简体中文 | [English](./README.en.md)
+
 DSH Web GUI 右侧文件侧边栏插件（`@linxin666/dsh-sidebar-preview`）。
 
 在对话中点击「产出文件」即可在右侧侧边栏查看文件内容，无需离开聊天界面。
